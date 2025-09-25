@@ -1,0 +1,18 @@
+# ===============================================================================
+# DEPENDÊNCIAS DO PROJETO - ANÁLISE DE VENDAS
+# ===============================================================================
+# Instalar com: pip install -r requirements.txt
+
+# Manipulação e análise de dados
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Visualização de dados
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Banco de dados (já incluído no Python padrão)
+# sqlite3 - biblioteca padrão do Python
+
+# Utilitários adicionais
+openpyxl>=3.0.0  # Para exportar dados para Excel (opcional)
